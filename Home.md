@@ -104,3 +104,16 @@ Listagem longa sem mostrar o dono
  Não ordena (ordem original do diretório)
 **`ls-Z`** 
  Mostra o contexto de segurança (SELinux)
+
+Exemplos do uso do comando ls:
+**`ls`** 
+
+Lista os arquivos do diretório atual.
+
+**`ls/bin/sbin`** 
+
+Lista os arquivos do diretório /bin e /sbin
+
+**`ls -la /bin`**
+
+Listagem completa (vertical) dos arquivos do diretório /bin inclusive os ocultos.
