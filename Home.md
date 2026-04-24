@@ -83,7 +83,7 @@ Semelhante ao `ls -g` a única diferença é que este comando mostra o grupo e o
 Usa ID numérico de usuário e grupo (em vez de nomes)
 **`Ls-L`** 
 Mostra o arquivo original (não o link simbólico)
-**`Ls-o1** 
+**`Ls-o`** 
 Listagem longa sem mostrar o dono
 
 **`Ls-p`** 
