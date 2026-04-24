@@ -79,28 +79,28 @@ Faz o mesmo que `ls -h`, mas usa unidades de 1000 ao invés de 1024 para especif
 
 Semelhante ao `ls -g` a única diferença é que este comando mostra o grupo e o dono.
 
-**'Ls -n'** 
+**`Ls -n`** 
 Usa ID numérico de usuário e grupo (em vez de nomes)
-**'Ls-L'** 
+**`Ls-L`** 
 Mostra o arquivo original (não o link simbólico)
-**'Ls-o'** 
+**`Ls-o1** 
 Listagem longa sem mostrar o dono
 
-**'Ls-p'** 
+**`Ls-p`** 
  Adiciona / no final dos diretórios
-**'Ls-R'** 
+**`Ls-R`** 
  Lista diretórios e subdiretórios (recursivo)
-**'Ls--full-time'**
+**`Ls--full-time`**
  Mostra data e hora completas
-**'Ls-f'** 
+**`Ls-f`** 
  Não ordena e já usa -a e -u
-**'ls-r'**
+**`ls-r`**
  Inverte a ordem da listagem
-**'ls -c'** 
+**`ls -c`** 
  Ordena pela data de alteração
-**'ls-X'** 
+**`ls-X`** 
  Ordena pela extensão
-**'ls-U'**
+**`ls-U`**
  Não ordena (ordem original do diretório)
-**'ls-Z'** 
+**`ls-Z`** 
  Mostra o contexto de segurança (SELinux)
