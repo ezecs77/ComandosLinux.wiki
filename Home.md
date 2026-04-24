@@ -117,3 +117,9 @@ Lista os arquivos do diretório /bin e /sbin
 **`ls -la /bin`**
 
 Listagem completa (vertical) dos arquivos do diretório /bin inclusive os ocultos.
+
+**`PWD`**
+Mostra o nome e caminho do diretório atual.
+Você pode usar o comando pwd para verificar em qual diretório se encontra (caso seu aviso de comandos
+não mostre isso).
+
